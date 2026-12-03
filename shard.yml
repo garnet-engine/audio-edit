@@ -1,0 +1,12 @@
+name: garnet-audio-edit
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Headless audio editing for Garnet - copy-on-write sample blocks, non-destructive edit lists, offline effects, loudness and spectral analysis, FLAC and WAV encoding
+
+dependencies:
+  # DSP effects (`Audio::Effect`) for offline chains, and `Audio::Sound.decode`
+  # for formats without a native reader here (MP3).
+  garnet-audio:
+    github: garnet-engine/audio
+    branch: main

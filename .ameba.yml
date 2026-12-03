@@ -1,0 +1,8 @@
+Globs:
+  - "src/**/*.cr"
+  - "spec/**/*.cr"
+
+Excluded:
+  - lib/**
+
+Version: "1.7.0"
